@@ -2,7 +2,7 @@
 
 1. To clone the repository, execute `https://github.com/zowe/vscode-extension-for-cics.git` on a terminal.
 2. Run `cd vscode-extension-for-cics` on the terminal to move into the repository.
-3. Run `npm i && npm run build` to install the node packages and create the `out` directory.
+3. Run `npm i && npm run build` on the terminal to install the node packages and create the `out` directory.
 
 ## Running the extension in debug mode
 
